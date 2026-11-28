@@ -1,0 +1,1 @@
+export default function Loading() { return <main id="main-content" className="loading-page" role="status"><span className="monogram">NA.</span><p className="annotation">Opening the journal…</p><span className="loading-rule"/></main>; }
